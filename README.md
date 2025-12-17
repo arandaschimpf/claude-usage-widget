@@ -1,8 +1,15 @@
 # Claude Usage Widget
 
-A beautiful, standalone Windows desktop widget that displays your Claude.ai usage statistics in real-time.
+Beautiful desktop apps that display your Claude.ai usage statistics in real-time.
+
+**Available for Windows and macOS**
 
 ![Claude Usage Widget](assets/claude-usage-screenshot.jpg)
+
+## Platform Support
+
+- **Windows** - Desktop widget with system tray (Electron)
+- **macOS** - Native menu bar app (Swift/SwiftUI) - [See macOS README](macos-app/README.md)
 
 ## Features
 
@@ -17,12 +24,18 @@ A beautiful, standalone Windows desktop widget that displays your Claude.ai usag
 
 ## Installation
 
-### Download Pre-built Release
+### macOS Users
+
+For the native macOS menu bar app, see the [macOS README](macos-app/README.md) for installation and build instructions.
+
+### Windows Users
+
+#### Download Pre-built Release
 1. Download the latest `Claude-Usage-Widget-Setup.exe` from [Releases](https://github.com/SlavomirDurej/claude-usage-widget/releases)
 2. Run the installer
 3. Launch "Claude Usage Widget" from Start Menu
 
-### Build from Source
+#### Build from Source
 
 **Prerequisites:**
 - Node.js 18+ ([Download](https://nodejs.org))
@@ -154,7 +167,7 @@ https://claude.ai/api/organizations/{org_id}/usage
 
 ## Roadmap
 
-- [ ] macOS support
+- [x] macOS support
 - [ ] Linux support
 - [ ] Custom themes
 - [ ] Notification alerts at usage thresholds
